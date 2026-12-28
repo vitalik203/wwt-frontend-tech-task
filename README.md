@@ -91,3 +91,13 @@ Also, to see how the compiled version of the program looks, you can use the scri
 ```shell
 npm run preview
 ```
+
+## Implementation notes
+
+No new dependencies were added.
+
+- `Apply` opens a confirmation dialog. `Apply new filter` saves the draft to the zustand store, `Use old filter` discards it, and `✕` / `Esc` returns to the filter with the draft intact.
+- Modals are native `<dialog>` elements, which provide the backdrop, focus handling and `Esc`.
+- `getFilters` stands in for the API by loading `filterData.json`; react-query handles the loading and error states.
+- Section and option names come from the data, so they differ from the placeholder texts in Figma.
+- Tests: `pnpm run test`.
