@@ -1,0 +1,4 @@
+# Dependencies that are allowed to run their install scripts
+allowBuilds:
+  '@swc/core': true
+  esbuild: true
